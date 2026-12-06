@@ -1,0 +1,12 @@
+{
+  "id": "staff_ymomm_saluto",
+  "name": "Saluto di ymomm",
+  "rarity": "COMUNE",
+  "category": "STAFF",
+  "subCategory": "ymomm",
+  "lore": "ymomm ti ha ufficialmente salutato in chat!",
+  "quest": {
+    "type": "CHAT_MESSAGE_FROM",
+    "targetName": "<ymomm> ti do il mio badges"
+  }
+}
